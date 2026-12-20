@@ -7,6 +7,8 @@ export type RelayMsg =
 
 type Handler = (m: RelayMsg) => void;
 
+const RELAY_CLOUD = (import.meta.env.VITE_RELAY_HOST as string | undefined) || 'sadak-kavach-upm6wwty7q-el.a.run.app';
+
 class Relay {
   private ws: WebSocket | null = null;
   private bc = new BroadcastChannel('sadak-kavach');
@@ -21,7 +23,9 @@ class Relay {
   private connect() {
     try {
       const proto = location.protocol === 'https:' ? 'wss' : 'ws';
-      this.ws = new WebSocket(`${proto}://${location.host}/relay`);
+      // On Vercel (static front end, no WebSockets) the relay room lives on the Cloud Run service.
+      const host = location.hostname.endsWith('.vercel.app') ? RELAY_CLOUD : location.host;
+      this.ws = new WebSocket(`${proto}://${host}/relay`);
       this.ws.onopen = () => { this.status = 'online'; };
       this.ws.onclose = () => { this.status = 'offline'; setTimeout(() => this.connect(), 2000); };
       this.ws.onerror = () => { this.status = 'offline'; };

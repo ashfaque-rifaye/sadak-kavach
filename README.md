@@ -7,6 +7,19 @@
 >
 > It accounts for fog, rain, hairpin bends, potholes, people and cattle, and stopped traffic hidden ahead. It runs on a phone, a ₹12k dash pod or an EV. It also warns the vehicles behind before a pile-up starts.
 
+
+## Live demo
+
+- **App:** https://sadak-kavach.vercel.app. Start at the home page; the guided tour walks through all six steps.
+- **Hosting:** the front end is on Vercel. The API (Gemini 3 Flash on Vertex AI, Chirp 3 HD voice) and the phone-to-screen relay run on Google Cloud Run (`asia-south1`): https://sadak-kavach-upm6wwty7q-el.a.run.app
+- **Google stack:**
+  - Gemini 3 Flash (Vertex AI) words the reasons, drafts the CAP alerts and answers in Ask Asha.
+  - Chirp 3 HD speaks the advice.
+  - Google Maps (Map Tiles API) is the control-room base map.
+  - Cloud Run runs the API and the relay.
+- **The safe-speed number always comes from the deterministic engine, never from AI.**
+- **Run it yourself:** `cd app && npm install && npm run dev`. Without Google credentials the app says "AI offline · rules engine", falls back to the browser voice and CARTO tiles, and still works.
+
 ## 1. Problem (2–3 sentences)
 - Fog and mist crashes killed **14,617 people in India in 2023** (MoRTH, *Road Accidents in India 2023*, Table 3.8, weather conditions).
 - Indian highways handle fog with **one fixed seasonal sign**: 75 km/h on the Yamuna Expressway from 15 Dec to 15 Feb.
