@@ -1,0 +1,26 @@
+{
+  "name": "Sadak Kavach",
+  "short_name": "Sadak Kavach",
+  "description": "Live safe speed for fog, rain, curves, potholes, people, cattle and stopped traffic. Prototype; simulated parts are labelled.",
+  "id": "./",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "theme_color": "#111315",
+  "background_color": "#111315",
+  "categories": ["navigation", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Phone sensor pod", "short_name": "Sensor pod", "description": "Use this phone's camera, motion sensor and GPS", "url": "./#/device", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Driver display", "short_name": "Driver display", "description": "Full-screen safe-speed display", "url": "./#/cluster", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}

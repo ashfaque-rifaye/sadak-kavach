@@ -1,0 +1,20 @@
+  30m  Today (fixed fog cap, no warning)                    collisions 16.68  involved 20.3  maxClosing  72 km/h  E[deaths] 0.104  pileups 100/100  advisory 29
+  30m  Advisory speed only (60% comply)                     collisions  2.59  involved  4.2  maxClosing  43 km/h  E[deaths] 0.014  pileups 60/100  advisory 29
+  30m  Queue warning only (40% equipped)                    collisions  9.76  involved 13.2  maxClosing  68 km/h  E[deaths] 0.056  pileups 100/100  advisory 29
+  30m  Sadak Kavach: 60% comply + 40% equipped              collisions  2.14  involved  3.6  maxClosing  40 km/h  E[deaths] 0.011  pileups 53/100  advisory 29
+  30m  Sadak Kavach: cell broadcast reach 90% + 60% comply  collisions  1.45  involved  2.6  maxClosing  32 km/h  E[deaths] 0.006  pileups 36/100  advisory 29
+  50m  Today (fixed fog cap, no warning)                    collisions  7.12  involved 10.2  maxClosing  57 km/h  E[deaths] 0.021  pileups 96/100  advisory 43
+  50m  Advisory speed only (60% comply)                     collisions  0.65  involved  1.1  maxClosing  13 km/h  E[deaths] 0.001  pileups 16/100  advisory 43
+  50m  Queue warning only (40% equipped)                    collisions  4.31  involved  6.6  maxClosing  47 km/h  E[deaths] 0.012  pileups 87/100  advisory 43
+  50m  Sadak Kavach: 60% comply + 40% equipped              collisions  0.38  involved  0.7  maxClosing   9 km/h  E[deaths] 0.001  pileups 8/100  advisory 43
+  50m  Sadak Kavach: cell broadcast reach 90% + 60% comply  collisions  0.12  involved  0.2  maxClosing   4 km/h  E[deaths] 0.001  pileups 1/100  advisory 43
+ 100m  Today (fixed fog cap, no warning)                    collisions  1.24  involved  2.1  maxClosing  13 km/h  E[deaths] 0.001  pileups 32/100  advisory 68
+ 100m  Advisory speed only (60% comply)                     collisions  1.47  involved  2.3  maxClosing  13 km/h  E[deaths] 0.001  pileups 32/100  advisory 68
+ 100m  Queue warning only (40% equipped)                    collisions  0.63  involved  1.2  maxClosing   8 km/h  E[deaths] 0.000  pileups 14/100  advisory 68
+ 100m  Sadak Kavach: 60% comply + 40% equipped              collisions  0.75  involved  1.3  maxClosing   9 km/h  E[deaths] 0.000  pileups 16/100  advisory 68
+ 100m  Sadak Kavach: cell broadcast reach 90% + 60% comply  collisions  0.19  involved  0.4  maxClosing   4 km/h  E[deaths] 0.000  pileups 2/100  advisory 68
+ 200m  Today (fixed fog cap, no warning)                    collisions  1.55  involved  2.6  maxClosing  15 km/h  E[deaths] 0.001  pileups 40/100  advisory 106
+ 200m  Advisory speed only (60% comply)                     collisions  1.55  involved  2.6  maxClosing  15 km/h  E[deaths] 0.001  pileups 40/100  advisory 106
+ 200m  Queue warning only (40% equipped)                    collisions  0.71  involved  1.3  maxClosing   9 km/h  E[deaths] 0.000  pileups 19/100  advisory 106
+ 200m  Sadak Kavach: 60% comply + 40% equipped              collisions  0.71  involved  1.3  maxClosing   9 km/h  E[deaths] 0.000  pileups 19/100  advisory 106
+ 200m  Sadak Kavach: cell broadcast reach 90% + 60% comply  collisions  0.17  involved  0.3  maxClosing   3 km/h  E[deaths] 0.000  pileups 3/100  advisory 106
