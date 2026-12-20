@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#56B4E9"/><stop offset="1" stop-color="#009E73"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="#0B0F14"/><path d="M32 8 L52 16 V32 C52 44 43 53 32 57 C21 53 12 44 12 32 V16 Z" fill="none" stroke="url(#g)" stroke-width="5"/><path d="M26 42 L32 22 L38 42" fill="none" stroke="#E6EDF3" stroke-width="4" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sadak Kavach">
+  <defs>
+    <linearGradient id="skEdge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC83D"/><stop offset="1" stop-color="#F28C28"/></linearGradient>
+    <linearGradient id="skFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22344A"/><stop offset="1" stop-color="#060A10"/></linearGradient>
+    <linearGradient id="skLine" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F4F7FA"/><stop offset=".55" stop-color="#F4F7FA" stop-opacity=".85"/><stop offset="1" stop-color="#F4F7FA" stop-opacity="0"/></linearGradient>
+    <linearGradient id="skFog" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E3ECF4" stop-opacity=".15"/><stop offset=".5" stop-color="#E3ECF4" stop-opacity=".8"/><stop offset="1" stop-color="#E3ECF4" stop-opacity=".15"/></linearGradient>
+    <clipPath id="skClip"><path d="M32 4.5 54.5 12.8V31c0 14.3-9.6 24.6-22.5 28.7C19.1 55.6 9.5 45.3 9.5 31V12.8Z"/></clipPath>
+  </defs>
+  <path d="M32 4.5 54.5 12.8V31c0 14.3-9.6 24.6-22.5 28.7C19.1 55.6 9.5 45.3 9.5 31V12.8Z" fill="url(#skFill)"/>
+  <g clip-path="url(#skClip)">
+    <path d="M12 62 30.8 27h2.4L52 62Z" fill="#2C3E52"/>
+    <path d="M12 62 30.8 27M52 62 33.2 27" stroke="url(#skLine)" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+    <path d="M32 59v-6M32 48.5v-4.2M32 40.8v-2.8" stroke="#FFC83D" stroke-width="2.3" stroke-linecap="round"/>
+    <rect x="4" y="29.5" width="56" height="4.6" rx="2.3" fill="url(#skFog)"/>
+    <rect x="8" y="36.6" width="48" height="3.4" rx="1.7" fill="url(#skFog)" opacity=".75"/>
+    <rect x="13" y="42.4" width="38" height="2.4" rx="1.2" fill="url(#skFog)" opacity=".45"/>
+  </g>
+  <path d="M32 4.5 54.5 12.8V31c0 14.3-9.6 24.6-22.5 28.7C19.1 55.6 9.5 45.3 9.5 31V12.8Z" fill="none" stroke="url(#skEdge)" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="32" cy="19" r="9" fill="#FFFFFF" stroke="#E5383B" stroke-width="3.4"/>
+  <text x="32" y="22.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="9.6" letter-spacing="-.3" fill="#0B0F14">35</text>
+</svg>

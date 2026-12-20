@@ -45,9 +45,9 @@ export function Icon({ name, size = 22, color = 'currentColor' }: IconProps & { 
 export function HazardSign({ size = 40 }: { size?: number }) {
   return <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden><path d="M12 2 1 21h22L12 2Z" fill="#D7261E" /><path d="M12 9v5M12 17.5v.5" stroke="#FFFFFF" strokeWidth={2.2} strokeLinecap="round" /></svg>;
 }
-/** Small roundel used as the brand mark. */
+/** The Sadak Kavach mark: a shield whose road vanishes into fog under a live speed roundel (public/brand/sk-mark.svg). */
 export function BrandMark({ size = 28 }: { size?: number }) {
-  return <svg width={size} height={size} viewBox="0 0 28 28" aria-hidden><circle cx="14" cy="14" r="11.5" fill="#FFFFFF" stroke="#D7261E" strokeWidth="5" /><path d="M9.5 18 14 9l4.5 9" fill="none" stroke="#111315" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>;
+  return <img src="./brand/sk-mark.svg" width={size} height={size} alt="" aria-hidden="true" style={{ display: 'block', flex: 'none' }} />;
 }
 
 /* ---------------- the roundel ---------------- */
